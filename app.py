@@ -205,6 +205,8 @@ class InvestmentAnalysis:
             b)Best-case, worst-case, and most likely scenario
             c)Suggested investor profile (conservative, aggressive, etc.)
             d)Long-term vs short-term strategy
+            e)Gains possible after 2 years
+            f) Personal recommendation
 
         When comparing these stocks, highlight the strongest performer and the most promising for investment.
         Format your response in markdown with headers, tables, and bullet points where appropriate.
